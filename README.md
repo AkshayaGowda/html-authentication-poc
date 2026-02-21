@@ -1,9 +1,9 @@
-HTML Authentication POC
+HTML Authentication System POC
 
 This project is a simple HTML-based authentication system created as a Proof of Concept.
 
 ->Pages Included:
-1. Login Page:
+1.Login Page:
 The Login Page allows existing users to enter their username and password.
 It contains a Login button which redirects the user to the Dashboard page.
 It also provides a Forgot Password? link for users who have forgotten their password and a Create a New Account link for new users to go to the Registration page.
@@ -30,9 +30,9 @@ It shows a “Welcome to My Dashboard” message.
 The page also contains a Logout button which redirects the user back to the Login page.
 
 ->Technology Used:
--HTML only
+-HTML only.
 
 ->Notes:
-- No CSS used
-- No JavaScript used
-- Navigation is done using anchor tags
+-No CSS used.
+-No JavaScript used.
+-Navigation is done using anchor tags with href attributes.
