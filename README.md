@@ -1,38 +1,64 @@
-HTML Authentication System POC
+# 🔐 Authentication System Styling (Bootstrap Styled)
 
-This project is a simple HTML-based authentication system created as a Proof of Concept.
+## 📌 Project Description
 
-->Pages Included:
-1.Login Page:
-The Login Page allows existing users to enter their username and password.
-It contains a Login button which redirects the user to the Dashboard page.
-It also provides a Forgot Password? link for users who have forgotten their password and a Create a New Account link for new users to go to the Registration page.
+This project is a responsive Authentication System built using **HTML5, Bootstrap 5, and custom CSS**.
+The goal of this project is to transform basic HTML authentication pages into a professional and visually appealing user interface.
 
-2.Registration Page:
-The Registration Page is used by new users to create an account.
-It allows users to enter their name, email ID, phone number, password, and confirm password.
-After clicking the Register button, the user is redirected back to the Login page.
-It also includes an I already have an account link to return to the Login page.
+The application includes all essential authentication pages with proper layout, styling, and responsiveness.
 
-3.Forgot Password Page
-The Forgot Password Page allows users to recover their account if they forget their password.
-Users can enter their registered email ID.
-On clicking the Send Password Reset Link button, the user is redirected to the Login page.
+---
 
-4.Reset Password Page
-The Reset Password Page allows users to set a new password.
-It contains fields for new password and confirm password.
-After clicking the Update Password button, the user is redirected back to the Login page.
+## 📄 Pages Included
 
-5.Dashboard Page
-The Dashboard Page is the main page displayed after successful login.
-It shows a “Welcome to My Dashboard” message.
-The page also contains a Logout button which redirects the user back to the Login page.
+* Login Page
+* Registration Page
+* Forgot Password Page
+* Reset Password Page
+* Dashboard Page
 
-->Technology Used:
--HTML only.
+---
 
-->Notes:
--No CSS used.
--No JavaScript used.
--Navigation is done using anchor tags with href attributes.
+## 🎨 Design Features
+
+* Bootstrap card-based layout
+* Styled form inputs and buttons
+* Responsive grid system
+* Custom color theme and gradient background
+* Hover effects and smooth transitions
+* Password visibility toggle feature
+
+---
+
+## 📸 Screenshots
+
+### 🔑 Login Page
+
+![Login](screenshots/login.png)
+
+### 📝 Register Page
+
+![Register](screenshots/register.png)
+
+### 🔐 Forgot Password Page
+
+![Forgot Password](screenshots/forgot-password.png)
+
+### 🔄 Reset Password Page
+
+![Reset Password](screenshots/reset-password.png)
+
+### 📊 Dashboard Page
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## ▶️ How to Run
+
+1. Clone or download this repository
+2. Open the project folder
+3. Run index.html in any web browser
+4. Navigate through the application
+
+
